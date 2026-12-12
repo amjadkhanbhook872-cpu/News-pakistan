@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News Pakistan | World News 24/7</title>
+<style>
+:root{--red:#d71920;--ink:#111827;--muted:#64748b;--line:#e5e7eb;--paper:#f5f6f8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,"Noto Nastaliq Urdu",sans-serif}
+a{color:inherit;text-decoration:none}.top{background:#101827;color:#fff;font-size:13px;padding:9px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line)}.head{max-width:1180px;margin:auto;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;font-size:30px;letter-spacing:-1px}.brand span{color:var(--red)}.tag{font-size:11px;color:var(--muted);letter-spacing:2px;margin-top:3px}
+.actions{display:flex;gap:9px;align-items:center}.btn{border:0;border-radius:5px;padding:10px 14px;font-weight:700;cursor:pointer}.red{background:var(--red);color:white}.light{background:#f0f2f5;color:#111827}
+nav{background:var(--red);color:white}.nav{max-width:1180px;margin:auto;padding:0 20px;display:flex;gap:0;overflow:auto}.nav a{padding:13px 15px;white-space:nowrap;font-size:14px;font-weight:700}.nav a:hover{background:#aa1117}
+.wrap{max-width:1180px;margin:22px auto;padding:0 20px}.breaking{background:#fff;border:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:12px 15px;margin-bottom:22px}.breaking strong{background:var(--red);color:white;padding:7px 10px;border-radius:3px;white-space:nowrap;font-size:12px}.breaking p{margin:0;font-weight:600}
+.grid{display:grid;grid-template-columns:1.7fr 1fr;gap:22px}.hero{background:#111827;color:#fff;min-height:340px;display:flex;align-items:end;padding:28px;border-radius:7px;position:relative;overflow:hidden;background-image:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80');background-size:cover;background-position:center}
+.kicker{color:#ff6b70;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1px}.hero h1{font-size:clamp(25px,4vw,40px);line-height:1.15;margin:10px 0}.hero p{color:#e5e7eb;max-width:650px;margin:0}
+.side{display:grid;gap:12px}.sidecard{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px}.sidecard h3{margin:7px 0;font-size:17px}.meta{color:var(--muted);font-size:12px}
+.section-title{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--red);margin:30px 0 16px;padding-bottom:9px}.section-title h2{font-size:22px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:7px;overflow:hidden}.thumb{height:145px;background:#dbe1e8;display:grid;place-items:center;color:#64748b;font-size:13px;background-size:cover;background-position:center}.body{padding:15px}.body h3{font-size:17px;line-height:1.35;margin:7px 0 9px}.body p{color:var(--muted);font-size:13px;line-height:1.55;margin:0}
+.search{width:min(260px,40vw);padding:10px;border:1px solid var(--line);border-radius:5px}
+footer{background:#101827;color:#cbd5e1;margin-top:45px;padding:30px 20px}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot b{color:white}
+.rtl{direction:rtl;text-align:right}.rtl .head,.rtl .breaking,.rtl .section-title,.rtl .foot{direction:rtl}.rtl .nav{direction:rtl}.rtl .hero{text-align:right}
+.admin{display:none;background:#fff;border:1px solid var(--line);padding:18px;border-radius:7px;margin-top:20px}.admin.show{display:block}.admin input,.admin textarea,.admin select{width:100%;padding:10px;margin:6px 0 12px;border:1px solid var(--line);border-radius:4px}.admin textarea{min-height:75px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.brand{font-size:24px}.hero{min-height:300px}.side{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.cards,.side{grid-template-columns:1fr}.head{align-items:flex-start}.actions{flex-direction:column;align-items:stretch}.search{width:100%}.breaking{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="top"><span id="date">Saturday, December 12, 2026</span><span>News Pakistan · World News 24/7</span></div>
+<header><div class="head"><div><div class="brand">NEWS <span>PAKISTAN</span></div><div class="tag" id="tagline">WORLD NEWS 24/7</div></div>
+<div class="actions"><input class="search" id="search" placeholder="Search news..." aria-label="Search news"><button class="btn light" id="lang">اردو</button><button class="btn red" id="adminBtn">Admin</button></div></div></header>
+<nav><div class="nav" id="nav"><a href="#top" data-en="Home" data-ur="صفحۂ اول">Home</a><a href="#pakistan" data-en="Pakistan" data-ur="پاکستان">Pakistan</a><a href="#world" data-en="World" data-ur="دنیا">World</a><a href="#business" data-en="Business" data-ur="کاروبار">Business</a><a href="#sports" data-en="Sports" data-ur="کھیل">Sports</a><a href="#technology" data-en="Technology" data-ur="ٹیکنالوجی">Technology</a><a href="#entertainment" data-en="Entertainment" data-ur="شوبز">Entertainment</a></div></nav>
+<main class="wrap" id="top">
+<div class="breaking"><strong id="breakingLabel">BREAKING</strong><p id="breakingText">Welcome to News Pakistan — your bilingual news destination.</p></div>
+<div class="grid">
+<article class="hero"><div><div class="kicker" id="heroCat">Top Story</div><h1 id="heroTitle">Your trusted destination for the latest headlines</h1><p id="heroDesc">Pakistan, world, business, sports and technology updates — all in one place.</p></div></article>
+<aside class="side" id="side">
+<div class="sidecard"><div class="kicker">EDITOR'S PICK</div><h3>News that matters, explained clearly</h3><div class="meta">News Pakistan Desk</div></div>
+<div class="sidecard"><div class="kicker">STAY INFORMED</div><h3>Explore headlines from Pakistan and around the world.</h3><div class="meta">Updated news layout</div></div>
+</aside></div>
+<div class="section-title"><h2 id="latestTitle">Latest News</h2><span class="meta" id="resultCount">6 stories</span></div>
+<div class="cards" id="cards"></div>
+<section class="admin" id="adminPanel"><h2>Publish a story / خبر شائع کریں</h2><label>Category</label><select id="category"><option>Pakistan</option><option>World</option><option>Business</option><option>Sports</option><option>Technology</option><option>Entertainment</option></select><label>Headline (English)</label><input id="titleEn" placeholder="Enter English headline"><label>سرخی (اردو)</label><input id="titleUr" placeholder="اردو سرخی لکھیں"><label>Short summary</label><textarea id="summary" placeholder="Write a short summary"></textarea><button class="btn red" id="publish">Publish story</button><p class="meta">Demo admin: stories are saved in this browser only. A secure online admin system needs hosting and a database.</p></section>
+</main>
+<footer><div class="foot"><div><b>NEWS PAKISTAN</b><div>World News 24/7</div></div><div>Pakistan · World · Business · Sports · Technology</div><div>© 2026 News Pakistan. Demo website.</div></div></footer>
+<script>
+const stories=[
+{cat:"Pakistan",en:"Pakistan: Latest national headlines and updates",ur:"پاکستان: تازہ قومی خبریں اور اہم اپ ڈیٹس",sum:"A sample news card for the Pakistan section. Replace this text with a verified report and source.",img:"https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=700&q=80"},
+{cat:"World",en:"World: Developments from across the globe",ur:"دنیا: دنیا بھر سے اہم پیش رفت",sum:"A sample international news summary. Add confirmed details and a publication date before publishing.",img:"https://images.unsplash.com/photo-1525400256322-6c3f2f3f5c6b?auto=format&fit=crop&w=700&q=80"},
+{cat:"Business",en:"Business: Markets, economy and industry",ur:"کاروبار: مارکیٹ، معیشت اور صنعت",sum:"Follow business and economic developments with clear context and reliable sourcing.",img:"https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80"},
+{cat:"Sports",en:"Sports: Scores, teams and major events",ur:"کھیل: اسکور، ٹیمیں اور بڑے مقابلے",sum:"A sample sports story. Update it with verified match information and attribution.",img:"https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=80"},
+{cat:"Technology",en:"Technology: Innovation and digital trends",ur:"ٹیکنالوجی: نئی ایجادات اور ڈیجیٹل رجحانات",sum:"Technology headlines, product developments and explainers in one place.",img:"https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80"},
+{cat:"Entertainment",en:"Entertainment: Film, television and culture",ur:"شوبز: فلم، ٹی وی اور ثقافت",sum:"Entertainment updates and cultural stories. Verify facts before publication.",img:"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80"}
+];
+let urdu=false;
+const $=id=>document.getElementById(id);
+function render(){const q=$("search").value.toLowerCase();const data=stories.filter(s=>(s.en+" "+s.ur+" "+s.cat).toLowerCase().includes(q));$("cards").innerHTML=data.map(s=>`<article class="card"><div class="thumb" style="background-image:url('${s.img}')"></div><div class="body"><div class="kicker">${s.cat}</div><h3>${urdu?s.ur:s.en}</h3><p>${s.sum}</p><div class="meta" style="margin-top:12px">News Pakistan Desk · Sample</div></div></article>`).join("");$("resultCount").textContent=data.length+(urdu?" خبریں":" stories");}
+$("lang").onclick=()=>{urdu=!urdu;document.body.classList.toggle("rtl",urdu);$("lang").textContent=urdu?"English":"اردو";$("tagline").textContent=urdu?"دنیا بھر کی خبریں، ہر وقت":"WORLD NEWS 24/7";$("breakingLabel").textContent=urdu?"اہم خبر":"BREAKING";$("breakingText").textContent=urdu?"نیوز پاکستان میں خوش آمدید — پاکستان اور دنیا کی خبریں ایک جگہ۔":"Welcome to News Pakistan — your bilingual news destination.";$("heroCat").textContent=urdu?"اہم خبر":"Top Story";$("heroTitle").textContent=urdu?"تازہ ترین خبروں کے لیے آپ کا قابلِ اعتماد پلیٹ فارم":"Your trusted destination for the latest headlines";$("heroDesc").textContent=urdu?"پاکستان، دنیا، کاروبار، کھیل اور ٹیکنالوجی کی خبریں ایک جگہ۔":"Pakistan, world, business, sports and technology updates — all in one place.";$("latestTitle").textContent=urdu?"تازہ ترین خبریں":"Latest News";document.querySelectorAll("#nav a").forEach(a=>a.textContent=a.dataset[urdu?"ur":"en"]);render();};
+$("search").addEventListener("input",render);
+$("adminBtn").onclick=()=> $("adminPanel").classList.toggle("show");
+$("publish").onclick=()=>{let en=$("titleEn").value.trim(),ur=$("titleUr").value.trim();if(!en&&!ur){alert("Enter a headline first");return}stories.unshift({cat:$("category").value,en:en||ur,ur:ur||en,sum:$("summary").value||"New story published from the demo admin panel.",img:"https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=700&q=80"});render();$("titleEn").value=$("titleUr").value=$("summary").value="";alert("Story added to this page. It is not online yet.");};
+render();
+</script>
+</body></html>
